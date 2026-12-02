@@ -45,7 +45,7 @@ class DistTests(unittest.TestCase):
         notices_file = root / "THIRD-PARTY-NOTICES.txt"
         notices_file.write_text("Notice text\n", encoding="utf-8")
         license_file = root / "LICENSE"
-        license_file.write_text("AGPL-3.0-only\n", encoding="utf-8")
+        license_file.write_text("Apache-2.0\n", encoding="utf-8")
         return {
             "exe": exe,
             "notices": notices_file,

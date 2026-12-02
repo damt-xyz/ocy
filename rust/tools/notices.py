@@ -256,6 +256,9 @@ def _select_reuse_files(
     files = sorted((f for f in license_dir.iterdir() if f.is_file()), key=lambda p: p.name)
     expr = license_expr or ""
     if "GPL-3.0-only" in expr and "LicenseRef-Slint-" in expr:
+        rf_files = [f for f in files if "ROYALTY-FREE" in f.name.upper()]
+        if rf_files:
+            return rf_files
         gpl_files = [f for f in files if f.name.upper().startswith("GPL-3.0")]
         if gpl_files:
             return gpl_files
@@ -408,9 +411,9 @@ def render_notices(notices: list[CrateNotice], package: str, target: str) -> str
         f"THIRD-PARTY SOFTWARE NOTICES AND LICENSES ({package}, {target})",
         "=" * 78,
         "",
-        "Ocy is licensed under AGPL-3.0-only (see LICENSE.txt).",
-        "Slint crates (GPL-3.0-only OR LicenseRef-Slint-*) are used under GPL-3.0-only,",
-        "which is compatible with AGPL-3.0-only per GPL-3.0 Section 13 and AGPL-3.0 Section 13.",
+        "Ocy is licensed under Apache-2.0 (see LICENSE.txt and NOTICE).",
+        "Slint crates (GPL-3.0-only OR LicenseRef-Slint-*) are used under",
+        "LicenseRef-Slint-Royalty-free-2.0 (with Made with Slint attribution) or GPL-3.0-only.",
         "",
         (
             f"Third-party crates in normal dependency closure: {len(crate_entries)} "
@@ -429,7 +432,7 @@ def render_notices(notices: list[CrateNotice], package: str, target: str) -> str
         )
         lic_display = crate.license_expr or f"file:{crate.license_file}"
         if "GPL-3.0-only" in lic_display and "LicenseRef-Slint-" in lic_display:
-            lic_display = f"{lic_display} [chosen: GPL-3.0-only]"
+            lic_display = f"{lic_display} [chosen: LicenseRef-Slint-Royalty-free-2.0]"
         suffix = "; licence text from upstream repository" if entry.from_upstream else ""
         ref_str = ", ".join(f"[{lic_id}] ({fname}{suffix})" for lic_id, fname in refs)
         lines.extend(

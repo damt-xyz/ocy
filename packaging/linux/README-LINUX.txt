@@ -76,4 +76,4 @@ Settings, break state, statistics, and logs are stored in:
 
 License
 -------
-Ocy is licensed under AGPL-3.0-only (see `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt`).
+Ocy is licensed under Apache-2.0 (see `LICENSE.txt`, `NOTICE`, and `THIRD-PARTY-NOTICES.txt`).

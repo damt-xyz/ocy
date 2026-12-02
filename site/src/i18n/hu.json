@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Ez kizárólag arra vonatkozik, hogyan készül és hogyan népszerűsítik az Ocyt. Amikor az Ocy fut, semmilyen MI-modell nem vesz részt benne.",
   "privacy.ai.body3": "Végig egy valódi ember irányítja a munkát, és ő dönt arról, mi kerül kiadásra.",
   "privacy.opensource.heading": "Nyílt forráskód",
-  "privacy.opensource.body": "Az Ocy AGPL-3.0 licenc alatt érhető el. A teljes forráskódot megnézheted a {github} oldalon, vagy {homeLink}.",
+  "privacy.opensource.body": "Az Ocy Apache-2.0 licenc alatt érhető el. A teljes forráskódot megnézheted a {github} oldalon, vagy {homeLink}.",
   "privacy.opensource.homeLink": "visszatérhetsz a főoldalra",
   "notFound.meta.title": "Az oldal nem található — Ocy",
   "notFound.meta.description": "Ezt az oldalt nem találjuk. Térj vissza az Ocy főoldalára.",

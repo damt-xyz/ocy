@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Dotyczy to wyłącznie tego, jak Ocy powstaje i jest promowany. Gdy Ocy działa, nie bierze w tym udziału żaden model sztucznej inteligencji.",
   "privacy.ai.body3": "Przez cały czas pracą kieruje prawdziwy człowiek, który decyduje, co zostanie wydane.",
   "privacy.opensource.heading": "Otwarty kod",
-  "privacy.opensource.body": "Ocy jest udostępniany na licencji AGPL-3.0. Cały kod źródłowy obejrzysz na {github} — albo {homeLink}.",
+  "privacy.opensource.body": "Ocy jest udostępniany na licencji Apache-2.0. Cały kod źródłowy obejrzysz na {github} — albo {homeLink}.",
   "privacy.opensource.homeLink": "wróć na stronę główną",
   "notFound.meta.title": "Nie ma takiej strony — Ocy",
   "notFound.meta.description": "Nie znaleźliśmy tej strony. Wróć na stronę główną Ocy.",

@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Hal ini hanya menyangkut cara Ocy dibuat dan dipromosikan. Saat Ocy dijalankan, tidak ada model AI yang terlibat.",
   "privacy.ai.body3": "Sepanjang proses, seorang manusia sungguhan mengarahkan pekerjaan dan memutuskan apa yang dirilis.",
   "privacy.opensource.heading": "Open source",
-  "privacy.opensource.body": "Ocy berlisensi AGPL-3.0. Anda bisa memeriksa seluruh kode sumbernya di {github} atau {homeLink}.",
+  "privacy.opensource.body": "Ocy berlisensi Apache-2.0. Anda bisa memeriksa seluruh kode sumbernya di {github} atau {homeLink}.",
   "privacy.opensource.homeLink": "kembali ke halaman utama",
   "notFound.meta.title": "Halaman tidak ditemukan — Ocy",
   "notFound.meta.description": "Halaman tersebut tidak ditemukan. Kembali ke beranda Ocy.",

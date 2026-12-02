@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Tas attiecas tikai uz to, kā Ocy tiek veidota un reklamēta. Kad Ocy darbojas, neviens mākslīgā intelekta modelis nav iesaistīts.",
   "privacy.ai.body3": "Visu laiku darbu vada īsts cilvēks, kas arī izlemj, kas tiek izlaists.",
   "privacy.opensource.heading": "Atvērtais kods",
-  "privacy.opensource.body": "Ocy ir licencēta saskaņā ar AGPL-3.0. Pilno pirmkodu vari apskatīt vietnē {github} vai {homeLink}.",
+  "privacy.opensource.body": "Ocy ir licencēta saskaņā ar Apache-2.0. Pilno pirmkodu vari apskatīt vietnē {github} vai {homeLink}.",
   "privacy.opensource.homeLink": "atgriezties sākumlapā",
   "notFound.meta.title": "Lapa nav atrasta — Ocy",
   "notFound.meta.description": "Šo lapu neizdevās atrast. Atgriezies Ocy sākumlapā.",

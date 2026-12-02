@@ -15,14 +15,14 @@
     timings, optional strict mode, and light or dark themes.</p>
   </description>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>AGPL-3.0-only</project_license>
+  <project_license>Apache-2.0</project_license>
   <launchable type="desktop-id">xyz.damt.ocy.desktop</launchable>
   <developer id="xyz.damt">
     <name>Daniel Mevit</name>
   </developer>
   <url type="homepage">https://ocy.damt.xyz/</url>
-  <url type="vcs-browser">https://github.com/danielmevit/ocy</url>
-  <url type="bugtracker">https://github.com/danielmevit/ocy/issues</url>
+  <url type="vcs-browser">https://github.com/damt-xyz/ocy</url>
+  <url type="bugtracker">https://github.com/damt-xyz/ocy/issues</url>
   <content_rating type="oars-1.1" />
   <releases>
     <release version="0.3.0" date="2026-11-27">

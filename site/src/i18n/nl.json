@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Dit gaat alleen over hoe Ocy wordt gemaakt en gepromoot. Als Ocy draait, is er geen AI-model bij betrokken.",
   "privacy.ai.body3": "Door het hele proces heen stuurt een echt mens het werk en beslist wat er wordt uitgebracht.",
   "privacy.opensource.heading": "Open source",
-  "privacy.opensource.body": "Ocy valt onder de AGPL-3.0-licentie. De volledige broncode is te bekijken op {github} of {homeLink}.",
+  "privacy.opensource.body": "Ocy valt onder de Apache-2.0-licentie. De volledige broncode is te bekijken op {github} of {homeLink}.",
   "privacy.opensource.homeLink": "terug naar de hoofdpagina",
   "notFound.meta.title": "Pagina niet gevonden — Ocy",
   "notFound.meta.description": "Die pagina is niet gevonden. Ga terug naar de hoofdpagina van Ocy.",

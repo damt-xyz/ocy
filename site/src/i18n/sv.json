@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Det gäller bara hur Ocy tas fram och marknadsförs. När Ocy körs är ingen AI-modell inblandad.",
   "privacy.ai.body3": "Hela tiden styr en riktig människa arbetet och bestämmer vad som släpps.",
   "privacy.opensource.heading": "Öppen källkod",
-  "privacy.opensource.body": "Ocy är licensierat under AGPL-3.0. Du kan granska hela källkoden på {github} eller {homeLink}.",
+  "privacy.opensource.body": "Ocy är licensierat under Apache-2.0. Du kan granska hela källkoden på {github} eller {homeLink}.",
   "privacy.opensource.homeLink": "gå tillbaka till startsidan",
   "notFound.meta.title": "Sidan hittades inte — Ocy",
   "notFound.meta.description": "Sidan kunde inte hittas. Gå tillbaka till Ocys startsida.",

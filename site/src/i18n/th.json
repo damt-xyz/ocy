@@ -152,7 +152,7 @@
   "privacy.ai.body2": "เรื่องนี้เกี่ยวกับวิธีสร้างและโปรโมต Ocy เท่านั้น ขณะที่ Ocy ทำงาน ไม่มีโมเดล AI เข้ามาเกี่ยวข้อง",
   "privacy.ai.body3": "ตลอดกระบวนการ มีคนจริง ๆ เป็นผู้กำกับงานและตัดสินใจว่าจะเผยแพร่อะไร",
   "privacy.opensource.heading": "โอเพนซอร์ส",
-  "privacy.opensource.body": "Ocy เผยแพร่ภายใต้สัญญาอนุญาต AGPL-3.0 คุณสามารถตรวจดูซอร์สโค้ดทั้งหมดได้ที่ {github} หรือ{homeLink}",
+  "privacy.opensource.body": "Ocy เผยแพร่ภายใต้สัญญาอนุญาต Apache-2.0 คุณสามารถตรวจดูซอร์สโค้ดทั้งหมดได้ที่ {github} หรือ{homeLink}",
   "privacy.opensource.homeLink": "กลับไปหน้าแรก",
   "notFound.meta.title": "ไม่พบหน้านี้ — Ocy",
   "notFound.meta.description": "หาหน้านี้ไม่เจอ กลับไปยังหน้าแรกของ Ocy",

@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Tämä koskee vain sitä, miten Ocy tehdään ja miten siitä viestitään. Kun Ocy on käynnissä, mikään tekoälymalli ei ole mukana.",
   "privacy.ai.body3": "Koko ajan oikea ihminen ohjaa työtä ja päättää, mitä julkaistaan.",
   "privacy.opensource.heading": "Avoin lähdekoodi",
-  "privacy.opensource.body": "Ocy on lisensoitu AGPL-3.0-lisenssillä. Voit tutkia koko lähdekoodin osoitteessa {github} tai {homeLink}.",
+  "privacy.opensource.body": "Ocy on lisensoitu Apache-2.0-lisenssillä. Voit tutkia koko lähdekoodin osoitteessa {github} tai {homeLink}.",
   "privacy.opensource.homeLink": "palata etusivulle",
   "notFound.meta.title": "Sivua ei löytynyt — Ocy",
   "notFound.meta.description": "Etsimääsi sivua ei löytynyt. Palaa Ocyn etusivulle.",

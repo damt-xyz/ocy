@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Aceasta privește doar felul în care este făcut și promovat Ocy. Când rulează Ocy, nu este implicat niciun model de IA.",
   "privacy.ai.body3": "Pe tot parcursul, o persoană reală conduce munca și hotărăște ce se lansează.",
   "privacy.opensource.heading": "Open source",
-  "privacy.opensource.body": "Ocy e licențiat sub AGPL-3.0. Poți vedea tot codul sursă pe {github} sau poți {homeLink}.",
+  "privacy.opensource.body": "Ocy e licențiat sub Apache-2.0. Poți vedea tot codul sursă pe {github} sau poți {homeLink}.",
   "privacy.opensource.homeLink": "să revii la pagina principală",
   "notFound.meta.title": "Pagina nu a fost găsită — Ocy",
   "notFound.meta.description": "Pagina nu a fost găsită. Întoarce-te la pagina principală Ocy.",

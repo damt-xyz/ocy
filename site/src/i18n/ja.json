@@ -152,7 +152,7 @@
   "privacy.ai.body2": "これは、Ocyの制作と宣伝の方法に限った話です。Ocyを実行しているときにAIモデルが使われることはありません。",
   "privacy.ai.body3": "全体を通して、実在の人間が作業を進め、何を公開するかを判断しています。",
   "privacy.opensource.heading": "オープンソース",
-  "privacy.opensource.body": "OcyはAGPL-3.0ライセンスで公開しています。ソースコード全体は {github} でご覧いただけます。{homeLink}こともできます。",
+  "privacy.opensource.body": "OcyはApache-2.0ライセンスで公開しています。ソースコード全体は {github} でご覧いただけます。{homeLink}こともできます。",
   "privacy.opensource.homeLink": "トップページへ戻る",
   "notFound.meta.title": "ページが見つかりません — Ocy",
   "notFound.meta.description": "お探しのページは見つかりませんでした。Ocyのトップページへお戻りください。",

@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Това се отнася само до начина, по който Ocy се създава и представя. Когато Ocy работи, не участва никакъв модел с изкуствен интелект.",
   "privacy.ai.body3": "През цялото време работата се води от реален човек, който решава какво да бъде публикувано.",
   "privacy.opensource.heading": "Отворен код",
-  "privacy.opensource.body": "Ocy е под лиценз AGPL-3.0. Целия изходен код можеш да разгледаш в {github} или {homeLink}.",
+  "privacy.opensource.body": "Ocy е под лиценз Apache-2.0. Целия изходен код можеш да разгледаш в {github} или {homeLink}.",
   "privacy.opensource.homeLink": "да се върнеш на началната страница",
   "notFound.meta.title": "Страницата не е намерена — Ocy",
   "notFound.meta.description": "Тази страница не съществува. Върни се на началната страница на Ocy.",

@@ -63,8 +63,8 @@ def build_readme(version: str) -> bytes:
         "  3. Delete this folder and %APPDATA%\\Ocy.\n"
         "\n"
         "License\n"
-        "  Ocy is licensed under the GNU Affero General Public License v3.0\n"
-        "  (AGPL-3.0-only). See LICENSE.txt and THIRD-PARTY-NOTICES.txt.\n"
+        "  Ocy is licensed under the Apache License, Version 2.0\n"
+        "  (Apache-2.0). See LICENSE.txt, NOTICE, and THIRD-PARTY-NOTICES.txt.\n"
     )
     return text.replace("\n", "\r\n").encode("utf-8")
 

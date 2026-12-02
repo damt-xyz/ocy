@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Ovo se odnosi samo na to kako se Ocy izrađuje i promovira. Kad Ocy radi, nijedan AI model nije uključen.",
   "privacy.ai.body3": "Sve vrijeme rad usmjerava stvarna osoba, koja odlučuje šta se objavljuje.",
   "privacy.opensource.heading": "Otvoreni kod",
-  "privacy.opensource.body": "Ocy je pod licencom AGPL-3.0. Cijeli izvorni kod možeš pregledati na {github} ili {homeLink}.",
+  "privacy.opensource.body": "Ocy je pod licencom Apache-2.0. Cijeli izvorni kod možeš pregledati na {github} ili {homeLink}.",
   "privacy.opensource.homeLink": "se vratiti na početnu stranicu",
   "notFound.meta.title": "Stranica nije pronađena — Ocy",
   "notFound.meta.description": "Ta stranica ne postoji. Vrati se na početnu stranicu Ocyja.",

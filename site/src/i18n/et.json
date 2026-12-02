@@ -152,7 +152,7 @@
   "privacy.ai.body2": "See puudutab ainult seda, kuidas Ocyt tehakse ja turundatakse. Kui Ocy töötab, ei osale selles ükski tehisintellekti mudel.",
   "privacy.ai.body3": "Kogu töö vältel juhib tööd päris inimene ja tema otsustab, mis välja antakse.",
   "privacy.opensource.heading": "Avatud lähtekood",
-  "privacy.opensource.body": "Ocy on litsentsitud AGPL-3.0 alusel. Täieliku lähtekoodiga saad tutvuda keskkonnas {github} või {homeLink}.",
+  "privacy.opensource.body": "Ocy on litsentsitud Apache-2.0 alusel. Täieliku lähtekoodiga saad tutvuda keskkonnas {github} või {homeLink}.",
   "privacy.opensource.homeLink": "naasta avalehele",
   "notFound.meta.title": "Lehte ei leitud — Ocy",
   "notFound.meta.description": "Seda lehte ei leitud. Mine tagasi Ocy avalehele.",

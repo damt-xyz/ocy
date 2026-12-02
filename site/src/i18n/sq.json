@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Kjo ka të bëjë vetëm me mënyrën si bëhet dhe promovohet Ocy. Kur Ocy ekzekutohet, nuk përfshihet asnjë model i inteligjencës artificiale.",
   "privacy.ai.body3": "Gjatë gjithë kohës, një person i vërtetë e drejton punën dhe vendos çfarë publikohet.",
   "privacy.opensource.heading": "Kod i hapur",
-  "privacy.opensource.body": "Ocy është i licencuar nën AGPL-3.0. Mund ta shohësh të gjithë kodin burimor në {github} ose {homeLink}.",
+  "privacy.opensource.body": "Ocy është i licencuar nën Apache-2.0. Mund ta shohësh të gjithë kodin burimor në {github} ose {homeLink}.",
   "privacy.opensource.homeLink": "kthehu te faqja kryesore",
   "notFound.meta.title": "Faqja nuk u gjet — Ocy",
   "notFound.meta.description": "Kjo faqe nuk u gjet. Kthehu te faqja kryesore e Ocy.",

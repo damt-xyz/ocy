@@ -152,7 +152,7 @@
   "privacy.ai.body2": "這只說明 Ocy 是如何製作與推廣的。執行 Ocy 時不涉及任何 AI 模型。",
   "privacy.ai.body3": "全程由真人主導工作，並決定發布哪些內容。",
   "privacy.opensource.heading": "開源",
-  "privacy.opensource.body": "Ocy 採用 AGPL-3.0 授權條款開源。你可以在 {github} 檢視每一行程式碼，也可以{homeLink}。",
+  "privacy.opensource.body": "Ocy 採用 Apache-2.0 授權條款開源。你可以在 {github} 檢視每一行程式碼，也可以{homeLink}。",
   "privacy.opensource.homeLink": "回到首頁",
   "notFound.meta.title": "找不到頁面 — Ocy",
   "notFound.meta.description": "找不到這個頁面，先回 Ocy 首頁看看吧。",

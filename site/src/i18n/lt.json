@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Tai susiję tik su tuo, kaip Ocy kuriama ir reklamuojama. Kai Ocy veikia, jokio dirbtinio intelekto modelio nenaudojama.",
   "privacy.ai.body3": "Visą laiką darbą kryptingai veda tikras žmogus ir jis sprendžia, kas išleidžiama.",
   "privacy.opensource.heading": "Atviras kodas",
-  "privacy.opensource.body": "Ocy platinama pagal AGPL-3.0 licenciją. Visą programos kodą gali peržiūrėti platformoje {github} arba {homeLink}.",
+  "privacy.opensource.body": "Ocy platinama pagal Apache-2.0 licenciją. Visą programos kodą gali peržiūrėti platformoje {github} arba {homeLink}.",
   "privacy.opensource.homeLink": "grįžti į pagrindinį puslapį",
   "notFound.meta.title": "Puslapis nerastas — Ocy",
   "notFound.meta.description": "Šio puslapio rasti nepavyko. Grįžk į Ocy pagrindinį puslapį.",

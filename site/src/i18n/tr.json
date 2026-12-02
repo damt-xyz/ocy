@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Bu yalnızca Ocy’nin nasıl yapıldığı ve tanıtıldığıyla ilgilidir. Ocy çalışırken hiçbir yapay zekâ modeli devreye girmez.",
   "privacy.ai.body3": "Baştan sona gerçek bir insan işi yönlendirir ve neyin yayımlanacağına karar verir.",
   "privacy.opensource.heading": "Açık kaynak",
-  "privacy.opensource.body": "Ocy, AGPL-3.0 ile lisanslanmıştır. Tüm kaynak kodunu {github} üzerinden inceleyebilir veya {homeLink}.",
+  "privacy.opensource.body": "Ocy, Apache-2.0 ile lisanslanmıştır. Tüm kaynak kodunu {github} üzerinden inceleyebilir veya {homeLink}.",
   "privacy.opensource.homeLink": "ana sayfaya dönebilirsin",
   "notFound.meta.title": "Sayfa bulunamadı — Ocy",
   "notFound.meta.description": "Bu sayfa bulunamadı. Ocy ana sayfasına dön.",

@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Týká se to pouze toho, jak Ocy vzniká a jak se propaguje. Když Ocy běží, žádný model umělé inteligence se nepoužívá.",
   "privacy.ai.body3": "Celou dobu práci řídí skutečný člověk, který rozhoduje o tom, co se vydá.",
   "privacy.opensource.heading": "Otevřený kód",
-  "privacy.opensource.body": "Ocy je pod licencí AGPL-3.0. Celý zdrojový kód si můžete prohlédnout na {github}, nebo se {homeLink}.",
+  "privacy.opensource.body": "Ocy je pod licencí Apache-2.0. Celý zdrojový kód si můžete prohlédnout na {github}, nebo se {homeLink}.",
   "privacy.opensource.homeLink": "vraťte na hlavní stránku",
   "notFound.meta.title": "Stránka nenalezena — Ocy",
   "notFound.meta.description": "Tuhle stránku jsme nenašli. Vraťte se na hlavní stránku Ocy.",

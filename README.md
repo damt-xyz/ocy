@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/danielmevit/ocy/releases/latest"><img src="https://img.shields.io/github/v/release/danielmevit/ocy?display_name=tag&sort=semver&color=2F7D62&label=download" alt="Latest release"/></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-2F7D62" alt="AGPL-3.0 license"/></a>
+  <a href="https://github.com/damt-xyz/ocy/releases/latest"><img src="https://img.shields.io/github/v/release/damt-xyz/ocy?display_name=tag&sort=semver&color=2F7D62&label=download" alt="Latest release"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-2F7D62" alt="Apache-2.0 license"/></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-2F7D62" alt="Windows 10 and 11"/>
   <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Linux-planned-7B8387" alt="macOS and Linux planned"/>
   <img src="https://img.shields.io/badge/Rust%20%C2%B7%20Slint-2F7D62" alt="Built with Rust and Slint"/>
@@ -249,8 +249,7 @@ This applies only to how Ocy is made and marketed. At runtime Ocy uses no AI mod
 
 Throughout, a real person steers the work and decides what is released.
 
-## Licence
+## License
 
-[GNU Affero General Public License v3.0](LICENSE). Ocy is built with [Slint](https://slint.dev) under its GPL-3.0
-option. Third-party licences ship in `THIRD-PARTY-NOTICES.txt`; see also [docs/rust/LICENSES.md](docs/rust/LICENSES.md).
+[Apache License, Version 2.0](LICENSE) (see [NOTICE](NOTICE)). Ocy is built with [Slint](https://slint.dev) under its Royalty-Free Desktop License v2.0 (with "Made with Slint" attribution) or GPL-3.0 option. Third-party licenses ship in `THIRD-PARTY-NOTICES.txt`; see also [docs/rust/LICENSES.md](docs/rust/LICENSES.md).
 Copyright © 2026 Daniel Mitev (Daniel Mevit). Made by [damt.xyz](https://damt.xyz).

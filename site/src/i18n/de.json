@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Das betrifft nur, wie Ocy entsteht und beworben wird. Wenn Ocy läuft, ist kein KI-Modell beteiligt.",
   "privacy.ai.body3": "Durchgehend steuert ein echter Mensch die Arbeit und entscheidet, was veröffentlicht wird.",
   "privacy.opensource.heading": "Open Source",
-  "privacy.opensource.body": "Ocy steht unter der Lizenz AGPL-3.0. Den vollständigen Quellcode findest du auf {github} — oder {homeLink}.",
+  "privacy.opensource.body": "Ocy steht unter der Lizenz Apache-2.0. Den vollständigen Quellcode findest du auf {github} — oder {homeLink}.",
   "privacy.opensource.homeLink": "zurück zur Startseite",
   "notFound.meta.title": "Seite nicht gefunden — Ocy",
   "notFound.meta.description": "Diese Seite gibt es nicht. Zurück zur Startseite von Ocy.",

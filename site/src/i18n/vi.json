@@ -152,7 +152,7 @@
   "privacy.ai.body2": "Điều này chỉ nói về cách Ocy được làm ra và quảng bá. Khi Ocy chạy, không có mô hình AI nào tham gia.",
   "privacy.ai.body3": "Xuyên suốt, một con người thật là người dẫn dắt công việc và quyết định những gì được phát hành.",
   "privacy.opensource.heading": "Mã nguồn mở",
-  "privacy.opensource.body": "Ocy phát hành theo giấy phép AGPL-3.0. Bạn có thể tự kiểm tra từng dòng mã trên {github} hoặc {homeLink}.",
+  "privacy.opensource.body": "Ocy phát hành theo giấy phép Apache-2.0. Bạn có thể tự kiểm tra từng dòng mã trên {github} hoặc {homeLink}.",
   "privacy.opensource.homeLink": "quay về trang chính",
   "notFound.meta.title": "Không tìm thấy trang — Ocy",
   "notFound.meta.description": "Không tìm thấy trang này. Quay lại trang chủ Ocy.",
