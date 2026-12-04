@@ -17,7 +17,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/featured.png" width="100%" alt="Ocy, a small sprout-headed mascot, looking to the side next to a short-break card that says Look left and right" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/exercises-dark.webp" />
+    <img src="assets/readme/exercises-light.webp" width="100%" alt="Ocy's hand-drawn exercises in motion: blinking, looking left and right, rolling the eyes, tracing a figure eight, palming and stretching the arms" />
+  </picture>
 </p>
 
 Long screen sessions dry and tire your eyes. About every 25 minutes Ocy shows one illustrated eye exercise for
@@ -37,6 +40,13 @@ fifteen seconds, and every hour it asks for a real five-minute break. In between
   mode to keep to the schedule.
 - **Light and at home in Windows.** About 3.7 MB of memory while it waits, light and dark themes, Narrator support
   and 40 languages.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/short-break-dark.png" />
+    <img src="assets/readme/short-break-light.png" width="560" alt="A short break card on the monitor you are using: Look left and right, with Ocy looking to the side and a countdown" />
+  </picture>
+</p>
 
 ## Install
 
