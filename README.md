@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://ocy.damt.xyz/">
-    <img src="assets/icons/app/ocy-app.svg" width="80" height="80" alt="Ocy app icon" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/brand-kit/logo/ocy-sprout-dark.svg" />
+      <img src="assets/brand-kit/logo/ocy-sprout-light.svg" width="80" height="80" alt="Ocy logo, a green sprout" />
+    </picture>
   </a>
 </p>
 
@@ -18,8 +21,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/exercises-dark.webp" />
-    <img src="assets/readme/exercises-light.webp" width="100%" alt="Ocy's hand-drawn exercises in motion: blinking, looking left and right, rolling the eyes, tracing a figure eight, palming and stretching the arms" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/break-card-dark.webp" />
+    <img src="assets/readme/break-card-light.webp" alt="Ocy's short break card on screen: Look left and right, with the sprout character looking left and right and a progress bar" />
   </picture>
 </p>
 
@@ -43,8 +46,8 @@ fifteen seconds, and every hour it asks for a real five-minute break. In between
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/short-break-dark.png" />
-    <img src="assets/readme/short-break-light.png" width="560" alt="A short break card on the monitor you are using: Look left and right, with Ocy looking to the side and a countdown" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/exercises-dark.webp" />
+    <img src="assets/readme/exercises-light.webp" width="100%" alt="Ocy's hand-drawn exercises in motion: blinking, looking left and right, rolling the eyes, tracing a figure eight, palming and stretching the arms" />
   </picture>
 </p>
 
