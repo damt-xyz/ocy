@@ -4,7 +4,9 @@ Audit of the normal (non-dev, non-build) dependency closure of `ocy-app` for Win
 generated offline from `cargo tree --locked -p ocy-app -e normal --target x86_64-pc-windows-msvc --prefix none`
 with crate metadata from `cargo metadata --locked --format-version 1`.
 
-- **Project licence:** `AGPL-3.0-only` (see repo root [`LICENSE`](../../LICENSE)).
+- **Project licence:** `Apache-2.0` since December 2026 (see repo root [`LICENSE`](../../LICENSE) and [`NOTICE`](../../NOTICE)).
+  The tables below were generated for version 0.2.2, when Ocy's own licence was `AGPL-3.0-only`; their "verdict"
+  columns and the first-party rows still show that earlier licence.
 - **Total crates in `ocy-app` normal closure:** **261** (9 local workspace crates + 252 third-party crates: **194** linked into `Ocy.exe` + **58** proc-macro / compile-time host crates; on a Linux host, `slint-macros` -> `i-slint-compiler` -> `fontique` pulls 3 Linux host crates `dlib`, `libc`, `yeslogic-fontconfig-sys` that are absent on a Windows build host).
 - **Test-only workspace crates (`skia-safe`, `skia-bindings`, `wgpu*`, `i-slint-backend-qt`, `i-slint-backend-testing`, `i-slint-renderer-skia`, `glutin*`, `ash`, `naga*`, `profiling`, `spirv`, etc. from `slint-interpreter` `[dev-dependencies]`):** not shipped (excluded from `Ocy.exe` and `THIRD-PARTY-NOTICES.txt`).
 
