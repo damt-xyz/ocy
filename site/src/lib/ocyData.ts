@@ -96,4 +96,4 @@ export function readExercises(lang = 'en'): ExerciseItem[] {
 export const STORE_URL = 'https://apps.microsoft.com/detail/9P0JGC2QK1P9';
 
 /** Source code. Linked only low-key from the footer and the privacy page. */
-export const REPO_URL = 'https://github.com/danielmevit/ocy';
+export const REPO_URL = 'https://github.com/damt-xyz/ocy';

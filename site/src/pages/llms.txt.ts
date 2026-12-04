@@ -13,7 +13,7 @@ const body = `# Ocy
 - Price: a one-time purchase after a 15-day free trial. No subscription, no ads.
 - Source code: https://github.com/damt-xyz/ocy (Apache-2.0)
 - Support: support@damt.xyz
-- Author: Daniel Mevit (https://damt.xyz)
+- Author: damt.xyz (https://damt.xyz)
 - Development: built by damt.xyz with extensive use of generative AI tools (code, tests, documentation,
   translations, website, store listing and marketing materials, maintenance),
   steered by a real person who decides what is released.

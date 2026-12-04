@@ -19,7 +19,7 @@ In **Partner Center → your product → Product management → Product identity
 
 | Environment variable | Partner Center source | Manifest element stamped |
 |---|---|---|
-| `OCY_STORE_IDENTITY_NAME` | Package/Identity/Name (e.g. `12345DanielMevit.Ocy`) | `<Identity Name="...">` (`__IDENTITY_NAME__`) |
+| `OCY_STORE_IDENTITY_NAME` | Package/Identity/Name (e.g. `12345Publisher.Ocy`) | `<Identity Name="...">` (`__IDENTITY_NAME__`) |
 | `OCY_STORE_PUBLISHER` | Package/Identity/Publisher (e.g. `CN=A1B2C3D4-...`) | `<Identity Publisher="...">` (`__PUBLISHER__`) |
 | `OCY_STORE_PUBLISHER_DISPLAY` | Package/Properties/PublisherDisplayName | `<PublisherDisplayName>` (`__PUBLISHER_DISPLAY_NAME__`) |
 | `OCY_STORE_DISPLAY_NAME` | Reserved Store product name (defaults to `Ocy` if unset) | `<Properties><DisplayName>` (`__DISPLAY_NAME__`) |

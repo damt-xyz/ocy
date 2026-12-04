@@ -13,8 +13,8 @@
 
     <Product>Ocy</Product>
     <Company>damt.xyz</Company>
-    <Authors>Daniel Mitev (Daniel Mevit)</Authors>
-    <Copyright>Copyright (c) 2026 Daniel Mitev (Daniel Mevit)</Copyright>
+    <Authors>damt.xyz</Authors>
+    <Copyright>Copyright (c) 2026 damt.xyz and contributors</Copyright>
     <Version>0.1.2</Version>
   </PropertyGroup>
 

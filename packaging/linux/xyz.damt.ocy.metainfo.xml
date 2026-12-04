@@ -18,7 +18,7 @@
   <project_license>Apache-2.0</project_license>
   <launchable type="desktop-id">xyz.damt.ocy.desktop</launchable>
   <developer id="xyz.damt">
-    <name>Daniel Mevit</name>
+    <name>damt.xyz</name>
   </developer>
   <url type="homepage">https://ocy.damt.xyz/</url>
   <url type="vcs-browser">https://github.com/damt-xyz/ocy</url>
@@ -39,15 +39,15 @@
   <screenshots>
     <screenshot type="default">
       <caption>Short break card with an illustrated eye exercise and countdown</caption>
-      <image type="source" width="912" height="338">https://raw.githubusercontent.com/danielmevit/ocy/main/assets/readme/short-break-light.png</image>
+      <image type="source" width="912" height="338">https://raw.githubusercontent.com/damt-xyz/ocy/main/assets/readme/short-break-light.png</image>
     </screenshot>
     <screenshot>
       <caption>Long break card reminding you to rest your eyes</caption>
-      <image type="source" width="1152" height="876">https://raw.githubusercontent.com/danielmevit/ocy/main/assets/readme/long-break-light.png</image>
+      <image type="source" width="1152" height="876">https://raw.githubusercontent.com/damt-xyz/ocy/main/assets/readme/long-break-light.png</image>
     </screenshot>
     <screenshot>
       <caption>Settings window with presets, timeline, and today's breaks</caption>
-      <image type="source" width="1120" height="1280">https://raw.githubusercontent.com/danielmevit/ocy/main/assets/readme/settings-light.png</image>
+      <image type="source" width="1120" height="1280">https://raw.githubusercontent.com/damt-xyz/ocy/main/assets/readme/settings-light.png</image>
     </screenshot>
   </screenshots>
   <requires>

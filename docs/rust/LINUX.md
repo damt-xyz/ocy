@@ -354,7 +354,7 @@ A scratch binary (not shipped) that prints, per session type (X11, GNOME Wayland
 - **Done (`L5a`):**
   - Finalized `packaging/linux/xyz.damt.ocy.yml` targeting `org.freedesktop.Platform` / `org.freedesktop.Sdk` `26.08` with `org.freedesktop.Sdk.Extension.rust-stable` (Rust 1.98.0, satisfying `rust/rust-toolchain.toml` `1.95.0`), offline `cargo --offline build --release --locked -p ocy-app`, `/app/bin/Ocy`, `.desktop`, metainfo, and hicolor icons (`64x64`, `128x128`, `256x256`, `512x512` rendered from SVG when `rsvg-convert` is present, and `scalable` SVG).
   - Updated `packaging/linux/xyz.damt.ocy.desktop` (`Exec=Ocy`, `Icon=xyz.damt.ocy`, `StartupWMClass=Ocy` to match the X11 `WM_CLASS` emitted from `argv[0]`).
-  - Updated `packaging/linux/xyz.damt.ocy.metainfo.xml` (release `0.2.2`, OARS `1.1`, homepage, developer `Daniel Mevit`, and screenshots pointing at `main` raw URLs).
+  - Updated `packaging/linux/xyz.damt.ocy.metainfo.xml` (release `0.2.2`, OARS `1.1`, homepage, developer `damt.xyz`, and screenshots pointing at `main` raw URLs).
   - Added `.github/workflows/linux-flatpak.yml` to validate `.desktop` + metainfo, generate `cargo-sources.json` via `flatpak-cargo-generator.py`, build the bundle, and upload artifact `ocy-linux-flatpak` (`Ocy-<version>-x86_64.flatpak`).
 - **Done (`L3a`):**
   - **Wayland `app_id` / `StartupWMClass`:** `ocy-app` calls `slint::set_xdg_app_id(ocy_app::instance::APP_ID)` (`"xyz.damt.ocy"`) on Linux before creating the first window, setting `xdg_toplevel.app_id` on Wayland and `WM_CLASS = ("", "xyz.damt.ocy")` on X11 via winit 0.30; updated `StartupWMClass=xyz.damt.ocy` in `packaging/linux/xyz.damt.ocy.desktop`.
