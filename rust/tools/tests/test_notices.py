@@ -62,7 +62,7 @@ class NoticesTests(unittest.TestCase):
             mit_text = "MIT License\n\nCopyright (c) 2026 Example\n"
 
             app_pkg, app_id = _make_crate(
-                root, "ocy-app", "0.2.0-dev", "Apache-2.0", {}, is_local=True
+                root, "ocy-app", "0.2.0-dev", "AGPL-3.0-only", {}, is_local=True
             )
             a_pkg, a_id = _make_crate(
                 root,
@@ -147,7 +147,7 @@ class NoticesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             app_pkg, _ = _make_crate(
-                root, "ocy-app", "0.2.0-dev", "Apache-2.0", {}, is_local=True
+                root, "ocy-app", "0.2.0-dev", "AGPL-3.0-only", {}, is_local=True
             )
             # Mapped crate WITHOUT source licence files -> uses vendored text
             taffy_pkg, _ = _make_crate(
@@ -275,7 +275,7 @@ class NoticesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             app_pkg, app_id = _make_crate(
-                root, "ocy-app", "0.2.0-dev", "Apache-2.0", {}, is_local=True
+                root, "ocy-app", "0.2.0-dev", "AGPL-3.0-only", {}, is_local=True
             )
             no_meta_pkg, no_meta_id = _make_crate(
                 root, "no-meta", "0.1.0", None, {"LICENSE": "MIT\n"}

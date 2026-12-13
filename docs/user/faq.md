@@ -15,7 +15,7 @@ Settings.
 
 ## Is it free?
 
-The source code is open under Apache-2.0, and the zip on the [GitHub releases](https://github.com/damt-xyz/ocy/releases/latest)
+The source code is open under AGPL-3.0, and the zip on the [GitHub releases](https://github.com/damt-xyz/ocy/releases/latest)
 page is free to download. The [Microsoft Store](https://apps.microsoft.com/detail/9P0JGC2QK1P9) version is a one-time
 purchase after a 15-day free trial: it is signed, updates itself and supports development. No subscription and no
 ads.

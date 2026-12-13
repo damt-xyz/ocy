@@ -411,7 +411,7 @@ def render_notices(notices: list[CrateNotice], package: str, target: str) -> str
         f"THIRD-PARTY SOFTWARE NOTICES AND LICENSES ({package}, {target})",
         "=" * 78,
         "",
-        "Ocy is licensed under Apache-2.0 (see LICENSE.txt and NOTICE).",
+        "Ocy is licensed under AGPL-3.0-only (see LICENSE.txt and NOTICE).",
         "Slint crates (GPL-3.0-only OR LicenseRef-Slint-*) are used under",
         "LicenseRef-Slint-Royalty-free-2.0 (with Made with Slint attribution) or GPL-3.0-only.",
         "",

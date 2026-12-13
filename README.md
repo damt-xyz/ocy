@@ -98,7 +98,7 @@ Throughout, a real person steers the work and decides what is released.
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE); see [NOTICE](NOTICE). Ocy is built with [Slint](https://slint.dev) under its Royalty-Free Desktop License v2.0 (with "Made with Slint" attribution) or GPL-3.0 option. Third-party licenses ship in `THIRD-PARTY-NOTICES.txt`; see also [docs/rust/LICENSES.md](docs/rust/LICENSES.md).
+Licensed under the [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`); see [NOTICE](NOTICE). Ocy is built with [Slint](https://slint.dev) under its Royalty-Free Desktop License v2.0 (with "Made with Slint" attribution) or GPL-3.0 option. Third-party licenses ship in `THIRD-PARTY-NOTICES.txt`; see also [docs/rust/LICENSES.md](docs/rust/LICENSES.md).
 
 Copyright © 2026 [damt.xyz](https://damt.xyz) and contributors. The license covers the code. It doesn't cover the Ocy and damt.xyz
-names and logos (Apache-2.0, section 6), so forks should use their own.
+names and logos, so forks should use their own.
